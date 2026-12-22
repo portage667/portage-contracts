@@ -1,0 +1,15 @@
+[package]
+name = "portage-tests"
+description = "Integration tests and mock contracts for the Portage Stellar contracts"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+portage-oft-adapter = { path = "../contracts/oft-adapter" }
+portage-quarantine = { path = "../contracts/quarantine" }

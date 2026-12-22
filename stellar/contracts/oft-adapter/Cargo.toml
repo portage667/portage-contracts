@@ -1,0 +1,17 @@
+[package]
+name = "portage-oft-adapter"
+description = "LayerZero OFT adapter for SEP-57 regulated tokens with identity checks on send and receive"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+doctest = false
+
+[dependencies]
+soroban-sdk = { workspace = true, features = ["hazmat-address"] }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
